@@ -25,3 +25,29 @@ There are no test, lint, or build commands — there is no tooling configured in
 - Remote: `origin` → `https://github.com/vikram831/dashboard.git`. Single branch, `main`, tracking `origin/main`.
 - History is a single squashed `upload` commit — there is no established commit message convention to follow yet, so use plain, descriptive messages.
 - No CI, hooks, or branch protection configured in this repo.
+
+
+## Git Workflow
+
+when making code changes
+1. Never commit directly to main or master branch
+2. Create a new branch before making changes.
+3. Branch name format:
+   - feature/<short-description>
+   - fix/<short-description>
+   - chore/<short-description>
+
+4. Check wheather a branch already exists before creating new.
+5. Keep commit small and focused 
+6. Commit using conventional commits:
+  - feat: 
+  - fix:
+  - chore:
+  - docs: 
+  - refector: 
+  - test: 
+
+7. Push the branch to remote
+8. Open pull request before merging directly. 
+9. Do not delete branches unless explicitly instructed.
+
