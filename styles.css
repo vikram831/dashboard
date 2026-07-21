@@ -3,16 +3,16 @@
    ============================================================ */
 :root {
   color-scheme: light;
-  --page:            #ffffff;
+  --page:            #f2f7fd;
   --surface-1:       #ffffff;
-  --surface-2:       #ffffff;
-  --text-primary:    #000000;
-  --text-secondary:  #333333;
-  --text-muted:      #666666;
-  --grid-line:       #e0e0e0;
-  --axis-line:       #b3b3b3;
-  --border:          rgba(0,0,0,0.10);
-  --border-strong:   rgba(0,0,0,0.16);
+  --surface-2:       #eaf2fb;
+  --text-primary:    #0b1f33;
+  --text-secondary:  #3b526b;
+  --text-muted:      #6b8299;
+  --grid-line:       #dbe7f6;
+  --axis-line:       #a9c2dd;
+  --border:          rgba(20,60,110,0.12);
+  --border-strong:   rgba(20,60,110,0.20);
 
   --series-1: #2a78d6; /* blue */
   --series-2: #008300; /* green */
